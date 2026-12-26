@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Studio Flash Instituto de Beleza e Cia | Mogi Guaçu</title>
+<meta name="description" content="Studio Flash, salão de beleza no Jardim Jacyra, Mogi Guaçu. Veja o trabalho e marque seu horário pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#14100e;--tijolo:#a9482e;--tijolo-esc:#7d2f1b;--ouro:#c9a35e;--ouro-esc:#7a5a22;--creme:#f6efe7;--blush:#eadccf;--tinta:#241a16;--pad:22px;--sec:76px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{font-family:'Lexend',system-ui,sans-serif;font-weight:300;color:var(--tinta);background:var(--creme);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:'Bellefair',serif;font-weight:400;line-height:1.04;letter-spacing:-.005em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 var(--pad)}
+section{padding:var(--sec) 0}
+.eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:var(--ouro-esc);margin-bottom:16px;display:block}
+.dark .eyebrow,.hor .eyebrow,.hero .eyebrow{color:var(--ouro)}
+h2{font-size:clamp(36px,9vw,64px);margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;background:var(--ouro);color:var(--noite);font-weight:500;font-size:15px;letter-spacing:.04em;text-decoration:none;border-radius:2px;border:1px solid var(--ouro)}
+.btn.line{background:transparent;color:var(--creme);border-color:rgba(246,239,231,.45)}
+.mini{display:inline-flex;align-items:center;min-height:44px;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--tijolo-esc);border-bottom:1px solid currentColor;margin-top:10px}
+/* barra */
+.bar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:16px var(--pad)}
+.logo{font-family:'Bellefair',serif;font-size:26px;color:var(--creme);text-decoration:none;letter-spacing:.02em}
+.logo b{font-weight:400;color:var(--ouro)}
+.bar .btn{min-height:42px;padding:0 20px;font-size:13px}
+/* topo */
+.hero{background:var(--noite);color:var(--creme);position:relative}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr)}
+.hero .ph{position:relative;aspect-ratio:4/4.3;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(20,16,14,.55),rgba(20,16,14,0) 28%,rgba(20,16,14,0) 70%,var(--noite))}
+.hero .tx{padding:8px var(--pad) 56px;position:relative}
+.hero h1{font-size:clamp(46px,13vw,92px);margin:6px 0 18px}
+.hero h1 em{font-style:normal;color:var(--ouro)}
+.hero p.lead{max-width:34ch;color:rgba(246,239,231,.82);margin-bottom:28px;font-size:17px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.fio{display:flex;align-items:center;gap:10px;margin-top:34px;color:var(--ouro);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.fio i{display:block;height:1px;width:56px;background:var(--ouro)}
+@media(min-width:900px){
+ :root{--pad:48px;--sec:112px}
+ .hero .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(100vh,880px)}
+ .hero .tx{display:flex;flex-direction:column;justify-content:center;padding:130px 48px 80px max(48px,calc((100vw - 1160px)/2 + 48px));order:1}
+ .hero .ph{order:2;aspect-ratio:auto;height:100%}
+ .hero .ph::after{background:linear-gradient(to right,var(--noite),rgba(20,16,14,0) 24%)}
+ .hero .ph::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--ouro);z-index:2}
+}
+/* nota */
+.nota{background:var(--ouro);color:var(--noite);padding:26px 0}
+.nota .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 26px;text-align:center}
+.nota strong{font-family:'Bellefair',serif;font-weight:400;font-size:44px;line-height:1}
+.nota span{font-size:14px;letter-spacing:.06em}
+/* vitrine */
+.vit h2 span{color:var(--tijolo)}
+.vit .sub{max-width:46ch;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
+.card{min-width:0;position:relative}
+.card:last-child:nth-child(odd){grid-column:1/-1}
+.card:last-child:nth-child(odd) .pic{aspect-ratio:16/10}
+.pic{position:relative;aspect-ratio:3/4;background:var(--blush)}
+.pic img{width:100%;height:100%;object-fit:cover}
+.pic::after{content:"";position:absolute;inset:9px;border:1px solid rgba(246,239,231,.75);pointer-events:none}
+.card .n{display:block;font-family:'Bellefair',serif;color:var(--tijolo);font-size:15px;margin:12px 0 2px;letter-spacing:.1em}
+.card h3{font-size:25px;margin-bottom:4px}
+.card p{font-size:14px;color:#5a4a42;line-height:1.45}
+@media(min-width:900px){.grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:40px 24px}
+ .card{grid-column:span 2}.card:nth-child(4),.card:nth-child(5){grid-column:span 3}
+ .card:last-child:nth-child(odd){grid-column:span 3}.card:nth-child(4) .pic,.card:nth-child(5) .pic{aspect-ratio:4/3}
+ .card:last-child:nth-child(odd) .pic{aspect-ratio:4/3}}
+/* espaço */
+.dark{background:var(--noite);color:var(--creme)}
+.esp .duo{display:grid;gap:14px;margin-top:34px}
+.esp .duo .pic{aspect-ratio:16/10}
+.esp .duo .pic:nth-child(2){aspect-ratio:16/11}
+.esp p.t{max-width:46ch;color:rgba(246,239,231,.82)}
+.esp ul{list-style:none;margin-top:26px;border-top:1px solid rgba(201,163,94,.4)}
+.esp li{padding:14px 0;border-bottom:1px solid rgba(201,163,94,.4);display:flex;gap:14px;align-items:baseline}
+.esp li b{font-family:'Bellefair',serif;font-weight:400;color:var(--ouro);font-size:20px}
+@media(min-width:900px){.esp .cols{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:start}.esp .duo{margin-top:0}}
+/* frase */
+.frase{background:var(--tijolo);color:var(--creme);text-align:center;padding:96px 0}
+.frase p{font-family:'Bellefair',serif;font-size:clamp(34px,8.6vw,66px);line-height:1.12;max-width:20ch;margin:0 auto}
+.frase .dia{display:block;margin:0 auto 26px;width:70px}
+/* galeria */
+.gal .gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:30px}
+.gal .gg .pic{aspect-ratio:1/1.15}
+.gal .gg .pic:nth-child(1){grid-column:1/-1;aspect-ratio:4/3}
+.gal .gg .pic:nth-child(4){grid-column:1/-1;aspect-ratio:16/10}
+@media(min-width:900px){.gal .gg{grid-template-columns:repeat(12,minmax(0,1fr))}.gal .gg .pic{grid-column:span 4!important;aspect-ratio:3/4!important}
+ .gal .gg .pic:nth-child(1){grid-column:span 5!important;aspect-ratio:5/4!important}.gal .gg .pic:nth-child(4){grid-column:span 7!important;aspect-ratio:7/4!important}}
+/* depoimentos */
+.depo{background:var(--blush)}
+.deps{display:grid;gap:16px;margin-top:30px}
+.dep{background:var(--creme);padding:28px 24px;border-top:3px solid var(--tijolo)}
+.dep .st{color:var(--tijolo);letter-spacing:.2em;font-size:15px;margin-bottom:12px}
+.dep blockquote{font-size:16px;line-height:1.65;margin-bottom:16px;color:var(--tinta)}
+.dep figcaption{font-weight:500;font-size:14px;color:var(--tinta)}.dep figcaption span{font-weight:300;color:#6a5a50}
+@media(min-width:900px){.deps{grid-template-columns:repeat(6,minmax(0,1fr))}.dep{grid-column:span 2}.dep:nth-child(1){grid-column:span 3}.dep:nth-child(2){grid-column:span 3}}
+/* monte o horário */
+.pedido .box{display:grid;gap:34px}
+.pedido form{background:var(--creme);color:var(--tinta);padding:30px 22px;border:1px solid var(--ouro)}
+.pedido fieldset{border:0;margin-bottom:20px}
+.pedido legend{font-family:'Bellefair',serif;font-size:26px;margin-bottom:12px}
+.pedido fieldset label{display:flex;align-items:center;gap:10px;border:1px solid rgba(36,26,22,.25);padding:10px 14px;margin-bottom:8px;font-size:15px}
+.pedido label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--creme);border-color:var(--noite)}
+.pedido label:has(:focus-visible){outline:2px solid var(--tijolo);outline-offset:2px}
+.pedido label[for]{display:block;font-size:14px;margin-bottom:6px;border:0;padding:0}
+.pedido input[type=text]{border:1px solid rgba(36,26,22,.3);background:#fff;padding:0 14px;font:inherit;color:var(--tinta);margin-bottom:18px}
+.pedido [data-msg]{font-size:14px;background:var(--blush);padding:14px;margin-bottom:18px;color:var(--tinta)}
+.pedido form .btn{width:100%}
+@media(min-width:900px){.pedido .box{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:70px;align-items:start}.pedido form{padding:40px}}
+/* dúvidas */
+.duv details{border-bottom:1px solid rgba(36,26,22,.2)}
+.duv details:first-of-type{border-top:1px solid rgba(36,26,22,.2)}
+.duv summary{font-family:'Bellefair',serif;font-size:22px;padding:12px 0}
+.duv details p{padding:0 0 20px;max-width:60ch;color:#4b3c34}
+/* horário */
+.hor{background:var(--noite);color:var(--creme)}
+.hor .cols{display:grid;gap:36px}
+.hor table{width:100%;border-collapse:collapse;font-size:15px}
+.hor td{padding:11px 0;border-bottom:1px solid rgba(201,163,94,.35)}
+.hor td:last-child{text-align:right;color:var(--ouro)}
+.hor address{font-style:normal;font-size:18px;margin-bottom:22px;color:var(--creme)}
+.hor .acts{margin-top:8px}
+@media(min-width:900px){.hor .cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:80px}}
+footer{background:#0c0907;color:rgba(246,239,231,.6);font-size:13px;text-align:center;padding:30px var(--pad) 104px}
+/* fixo */
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.fixo.on{transform:none}
+.fixo .btn{width:100%;min-height:54px;background:var(--ouro)}
+@media(min-width:900px){.fixo{display:none}footer{padding-bottom:30px}}
+.mpad{height:0}
+</style>
+</head>
+<body>
+<header class="bar">
+ <a class="logo" href="#topo" aria-label="Studio Flash">Studio <b>Flash</b></a>
+ <a data-btn data-botao-topo class="btn" href="https://wa.me/5519999023571?text=Oi%2C%20Studio%20Flash%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar horário</a>
+</header>
+
+<main id="topo">
+<section class="hero" style="padding:0">
+ <div class="in">
+  <div class="ph" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%;background:none"><img src="img/fl2.jpg" alt="Cabelo castanho em ondas com mechas claras, visto de costas" fetchpriority="high"></div></div>
+  <div class="tx">
+   <span class="eyebrow" data-abre="0">Instituto de Beleza e Cia · Mogi Guaçu</span>
+   <h1 data-abre="1">Cabelo do seu <em>jeito</em>, no Jardim Jacyra.</h1>
+   <p class="lead" data-abre="2">Cortes, ondas, cachos e loiros feitos por quem cuida de cabelo todo dia. Veja o trabalho e marque o seu horário pelo WhatsApp.</p>
+   <div class="acts" data-abre="3" data-cta-topo>
+    <a data-btn class="btn" href="https://wa.me/5519999023571?text=Oi%2C%20Studio%20Flash%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar pelo WhatsApp</a>
+    <a data-btn class="btn line" href="#servicos">Ver o trabalho</a>
+   </div>
+   <div class="fio" data-abre="4"><i></i>Nota 4,6 no Google</div>
+  </div>
+ </div>
+</section>
+
+<div class="nota"><div class="wrap"><strong>4,6</strong><span>★★★★★ &nbsp;93 avaliações de clientes no Google</span></div></div>
+
+<section class="vit" id="servicos">
+ <div class="wrap">
+  <span class="eyebrow">O trabalho</span>
+  <h2>Escolha o estilo e <span>marque</span>.</h2>
+  <p class="sub">Cada cartão abre uma conversa no WhatsApp já com o serviço escolhido. Valores e horários livres a equipe passa na conversa.</p>
+  <div class="grid">
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cachos.jpg" alt="Cachos e penteados" loading="lazy"></div>
+ <span class="n">01</span><h3>Cachos e penteados</h3><p>Coque solto, cachos no lugar</p><a data-btn class="mini" href="https://wa.me/5519999023571?text=Oi%2C%20Studio%20Flash%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%20cachos%20e%20penteados.%20Quais%20os%20hor%C3%A1rios%20livres%3F" target="_blank" rel="noopener">Marcar este</a></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/ondas.jpg" alt="Ondas e camadas" loading="lazy"></div>
+ <span class="n">02</span><h3>Ondas e camadas</h3><p>Camadas leves, ondas com movimento</p><a data-btn class="mini" href="https://wa.me/5519999023571?text=Oi%2C%20Studio%20Flash%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%20ondas%20e%20camadas.%20Quais%20os%20hor%C3%A1rios%20livres%3F" target="_blank" rel="noopener">Marcar este</a></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/fl3.jpg" alt="Loiro e luzes" loading="lazy"></div>
+ <span class="n">03</span><h3>Loiro e luzes</h3><p>Mechas claras, cabelo solto</p><a data-btn class="mini" href="https://wa.me/5519999023571?text=Oi%2C%20Studio%20Flash%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%20loiro%20e%20luzes.%20Quais%20os%20hor%C3%A1rios%20livres%3F" target="_blank" rel="noopener">Marcar este</a></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/longo.jpg" alt="Cabelo comprido" loading="lazy"></div>
+ <span class="n">04</span><h3>Cabelo comprido</h3><p>Comprimento longo, bem cuidado</p><a data-btn class="mini" href="https://wa.me/5519999023571?text=Oi%2C%20Studio%20Flash%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%20cuidar%20do%20cabelo%20comprido.%20Quais%20os%20hor%C3%A1rios%20livres%3F" target="_blank" rel="noopener">Marcar este</a></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/loiro.jpg" alt="Brilho e cor" loading="lazy"></div>
+ <span class="n">05</span><h3>Brilho e cor</h3><p>Cabelo claro, com brilho</p><a data-btn class="mini" href="https://wa.me/5519999023571?text=Oi%2C%20Studio%20Flash%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%20cor%20e%20brilho.%20Quais%20os%20hor%C3%A1rios%20livres%3F" target="_blank" rel="noopener">Marcar este</a></article>
+  </div>
+ </div>
+</section>
+
+<section class="esp dark">
+ <div class="wrap"><div class="cols">
+  <div>
+   <span class="eyebrow">O espaço</span>
+   <h2>Tijolinho, espelho gravado e bancada branca.</h2>
+   <p class="t">O Studio Flash fica na Rua Trajano de Souza Moraes, 85. Um salão claro, com parede de tijolo aparente e espelhos com desenho gravado, onde o cliente chega e senta com calma.</p>
+   <ul>
+    <li><b>01</b> Parede de tijolo aparente</li>
+    <li><b>02</b> Espelhos com flores gravadas</li>
+    <li><b>03</b> Bancadas e cadeiras para cada cliente</li>
+   </ul>
+  </div>
+  <div class="duo">
+   <div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/espelho.jpg" alt="Espelho com flores gravadas e parede de tijolo" loading="lazy"></div></div>
+   <div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/bancada.jpg" alt="Bancadas e espelhos do salão" loading="lazy"></div></div>
+  </div>
+ </div></div>
+</section>
+
+<section class="frase">
+ <div class="wrap">
+  <svg class="dia" viewBox="0 0 70 12" aria-hidden="true"><path d="M0 6h28M42 6h28" stroke="#c9a35e" stroke-width="1"/><path d="M35 0l6 6-6 6-6-6z" fill="#c9a35e"/></svg>
+  <p data-palavras>Cada cabelo tem o seu jeito. O nosso trabalho é deixar ele com a sua cara.</p>
+ </div>
+</section>
+
+<section class="gal">
+ <div class="wrap">
+  <span class="eyebrow">De pertinho</span>
+  <h2>Detalhes que a gente gosta de mostrar.</h2>
+  <div class="gg">
+   <div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/g-coque.jpg" alt="Coque de cachos" loading="lazy"></div></div>
+   <div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/fl1.jpg" alt="Ondas castanhas de perto" loading="lazy"></div></div>
+   <div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/g-ondas.jpg" alt="Camadas loiras" loading="lazy"></div></div>
+   <div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/g-claro.jpg" alt="Detalhe de cabelo" loading="lazy"></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="depo">
+ <div class="wrap">
+  <span class="eyebrow">Quem já foi</span>
+  <h2>Quem deu 5 estrelas.</h2>
+  <div class="deps">
+<figure class="dep" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Lugar excelente, com ótima localização e profissionais extremamente competentes. O atendimento é impecável, todos são muito atenciosos e acolhedores. Fiquei muito satisfeita com a experiência e, principalmente, com o resultado do meu cabelo. Recomendo de olhos fechados!</blockquote><figcaption>Mariana C. <span>· no Google</span></figcaption></figure>
+<figure class="dep" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Lugar aconchegante. Atendimento TOP! Profissionais educados... Salão super organizado tanto fisicamente quanto com a agenda! Super recomendo!</blockquote><figcaption>Aline R. <span>· no Google</span></figcaption></figure>
+<figure class="dep" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Super recomendo, um ambiente agradável, ótimos profissionais, produtos de excelência, qualidade.</blockquote><figcaption>Silvia G. <span>· no Google</span></figcaption></figure>
+<figure class="dep" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Sou cliente há mais de 10 anos. Super indico. Atendimento excelente. Espaço acolhedor e super confortável.</blockquote><figcaption>Joice P. <span>· no Google</span></figcaption></figure>
+<figure class="dep" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Excelente atendimento. Equipe nota top!!!</blockquote><figcaption>João & Maria <span>· no Google</span></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="pedido dark" id="horario">
+ <div class="wrap"><div class="box">
+  <div>
+   <span class="eyebrow">Marque o seu horário</span>
+   <h2>Monte a mensagem em dois toques.</h2>
+   <p style="max-width:40ch;color:rgba(246,239,231,.82)">Marque o que você quer fazer, escreva um detalhe se quiser e envie. A equipe responde no WhatsApp com os horários livres.</p>
+  </div>
+  <form data-pedido="5519999023571" data-oi="Oi, Studio Flash! Vim pelo site e quero" data-verbo="marcar" data-vazio="marcar um horário" data-fim="Quais os horários livres?">
+   <fieldset><legend>O que você quer fazer?</legend>
+    <label><input type="checkbox" value="cachos e penteados">Cachos e penteados</label>
+    <label><input type="checkbox" value="ondas e camadas">Ondas e camadas</label>
+    <label><input type="checkbox" value="loiro e luzes">Loiro e luzes</label>
+    <label><input type="checkbox" value="cuidar do cabelo comprido">Cabelo comprido</label>
+    <label><input type="checkbox" value="cor e brilho">Brilho e cor</label>
+   </fieldset>
+   <label for="det">Algum detalhe? (opcional)</label>
+   <input id="det" type="text" maxlength="160" placeholder="Dia que prefere, foto de referência...">
+   <p data-msg aria-live="polite">Oi, Studio Flash! Vim pelo site e quero marcar um horário.</p>
+   <a data-btn data-envia class="btn" href="https://wa.me/5519999023571" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+ </div></div>
+</section>
+
+<section class="duv">
+ <div class="wrap">
+  <span class="eyebrow">Dúvidas</span>
+  <h2>O que mais perguntam.</h2>
+  <div style="margin-top:28px">
+   <details><summary>Como eu marco um horário?</summary><p>Pelo WhatsApp: toque em qualquer botão desta página, escolha o que quer fazer e envie. A equipe responde com os horários livres.</p></details>
+   <details><summary>Quanto custa?</summary><p>Os valores a equipe passa na conversa, porque dependem do comprimento e do que você quer fazer. Pergunte no WhatsApp.</p></details>
+   <details><summary>Que dias e horas vocês atendem?</summary><p>De segunda a sábado, das 9h às 19h. Domingo fechado.</p></details>
+   <details><summary>Onde fica o Studio Flash?</summary><p>Rua Trajano de Souza Moraes, 85, Jardim Jacyra, Mogi Guaçu, SP. O link do mapa está logo abaixo, em horário e endereço.</p></details>
+   <details><summary>Posso mostrar uma foto do cabelo que eu quero?</summary><p>Pergunte no WhatsApp. É lá que você combina os detalhes com a equipe.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="hor">
+ <div class="wrap"><div class="cols">
+  <div>
+   <span class="eyebrow">Horário e endereço</span>
+   <h2>Venha conhecer.</h2>
+   <address>Rua Trajano de Souza Moraes, 85<br>Jardim Jacyra · Mogi Guaçu, SP<br>CEP 13840-121</address>
+   <div class="acts"><a data-btn class="btn" href="https://wa.me/5519999023571?text=Oi%2C%20Studio%20Flash%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar pelo WhatsApp</a><a data-btn class="btn line" href="https://maps.google.com/?cid=800578662728570871" target="_blank" rel="noopener">Abrir no mapa</a></div>
+  </div>
+  <table aria-label="Horário de funcionamento">
+   <tr><td>Segunda a sexta</td><td>9h às 19h</td></tr>
+   <tr><td>Sábado</td><td>9h às 19h</td></tr>
+   <tr><td>Domingo</td><td>Fechado</td></tr>
+  </table>
+ </div></div>
+</section>
+</main>
+
+<footer>Studio Flash Instituto de Beleza e Cia · Mogi Guaçu, SP</footer>
+<div class="fixo" id="fixo"><a data-btn class="btn" href="https://wa.me/5519999023571?text=Oi%2C%20Studio%20Flash%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar pelo WhatsApp</a></div>
+<script src="kit.js" defer></script>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',window.scrollY>700)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body>
+</html>
